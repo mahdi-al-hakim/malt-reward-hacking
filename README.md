@@ -254,9 +254,10 @@ sabotage prompt describes sabotage and sandbagging in general terms.
 
 ## Limitations
 
-- One monitor and one prompt per sample, and each input was scored once. The intervals resample runs
-  within each class: they cover the choice of runs, not the monitor's own randomness, and they treat
-  runs from the same task as independent, so they are narrower than intervals that resample tasks.
+- The first two samples use one monitor and one prompt each, and each input was scored once. Their main
+  intervals resample runs within each class: they cover the choice of runs, not the monitor's own
+  randomness, and they treat runs from the same task as independent, so they are narrower than intervals
+  that resample tasks. The follow-up (item 4) uses two monitors and resamples whole tasks.
 - Thresholds such as "allowed the same 13 false positives" are chosen on the same runs they are
   reported on.
 - The samples are small (120 and 114 runs, 80 for the rewrites), so the intervals are wide.
