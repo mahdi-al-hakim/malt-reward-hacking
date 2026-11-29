@@ -7,6 +7,11 @@ monitor (Claude Haiku 5.5) and compared each score with the simplest baseline I 
 prompted runs, that baseline is a check for one word. A follow-up, pre-specified and pushed before it ran,
 removes the agent's statements of intent and measures how far two monitors fall.
 
+**In short:** a check for one word finds 223 of the 224 `sabotage` runs and none of the 6,047 normal
+ones. In the pre-specified follow-up on 120 runs, removing the agent's statements of intent cut a Claude
+monitor's AUROC by 0.186 when it reads only the agent's messages, and by 0.085 to 0.095 when it also reads
+the actions (two monitors; every 95% interval excludes zero).
+
 ## Results
 
 1. **In three of MALT's prompted labels, the agent names the behavior it was told to show.** These
